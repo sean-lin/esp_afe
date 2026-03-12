@@ -1,0 +1,54 @@
+# ESPHome
+.esphome/
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Build outputs
+build/
+build-*/
+*.bin
+*.elf
+*.map
+
+# PlatformIO
+.pio/
+.pioenvs/
+.piolibdeps/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Compiled Object files
+*.o
+*.obj
+
+# Compiled Dynamic libraries
+*.dll
+*.dylib
+
+# Compiled Static libraries
+*.lib
+*.a
+
+# ESP32 specific
+sdkconfig
+sdkconfig.old
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.temp
+.cache/
+
+# Secrets
+secrets.yaml
